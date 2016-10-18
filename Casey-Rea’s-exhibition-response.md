@@ -1,0 +1,10 @@
+**Mengni Feng**
+**Casey Rea’s exhibition response**
+![](https://67.media.tumblr.com/7d6d0b4e1d283d7ca8c909a65bf12a1a/tumblr_inline_oek6shiV9m1u05jo6_540.png)
+
+There was a debate among our class after we visited Casey Reas’s solo exhibition at Bitform Gallery. Most of our classmates, even teachers indicate that they cannot see any emotion behind this kind of computer generative work. They claimed that whether a work is a great artwork, is to see if this work shows emotions of its artists.
+
+However, I did not think about that during my visiting. Even though this kind of work is not a new stuff that amazed me a lot, I do appreciate its conceptual idea. I did a lot of research on digital arts last semester, and the members of the aesthetics and computation group which included John Maeda, Casey Reas, and Ben fry and others, they are like pioneers of computer art. We could argue whether they are artists or just programmer but we have to admit that without them, there is fewer possibilities were given to us as fundamental to build upon. I think this kind of works has their own way of aesthetic, and this triggered certain ambiguity that may confuse us a little. because we cannot reach a common sense on this work. After I have read a book called Generative Arts, things became clearer to me. The author said that generative art is to use logic and computing, that kind of mechanical thinking and operation, to growth organic world. 
+
+For me, this kind of computer generative artwork is not that emotionless as what most people thought. At least, when I entered Biform Gallery I have felt a unique and immersive experience, which formed a strong contrast with outside Chinatown Street. I remember when I stand in the middle of the showroom, and there were 4-5 Casey’s works projected on those walls surround me, and all the content that Casey made has become a texture not only projected on canvas and also projected on me. It actually made me had a feeling of myself within a virtual word. 
+
