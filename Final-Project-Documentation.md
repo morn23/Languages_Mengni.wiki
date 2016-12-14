@@ -18,6 +18,6 @@ Image documentation:
 
 ![](https://s27.postimg.org/6cu5qnwnn/Screen_Shot_2016_12_14_at_8_29_40_AM.png)
 <iframe src="https://player.vimeo.com/video/195588925" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-<p><a href="https://vimeo.com/195588925">digitize</a> from <a href="https://vimeo.com/fengmengni">fengmengni</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+<p><a href="https://vimeo.com/195588925">being digitize</a> from <a href="https://vimeo.com/fengmengni">fengmengni</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
 
 Evaluation: During the final exhibition, did people interact with your project as expected? What changes and additions would you make to the project, if you were to work on it further?
