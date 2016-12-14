@@ -20,4 +20,8 @@ Image documentation:
 <iframe src="https://player.vimeo.com/video/195588925" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/195588925">being digitize</a> from <a href="https://vimeo.com/fengmengni">fengmengni</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
 
-Evaluation: During the final exhibition, did people interact with your project as expected? What changes and additions would you make to the project, if you were to work on it further?
+Evaluation:
+
+During the final exhibition, some of our classmates have became active in front of the screen, even use their cell phone trying to record the screen. As my observation of my viewers, I found out that our generation are already get used to looking ourselves appealing on the digital screen, so that we do not even realize we have been programmed in the same time.
+
+I would develop my own generative background audio accommodate to this program if I am going to work on it or even exhibit it further.
