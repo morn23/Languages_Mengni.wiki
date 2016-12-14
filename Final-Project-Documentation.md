@@ -1,9 +1,9 @@
 Description
 
 Being Digitized is an interactive real-time reality transformation program that I coded in processing software.
-it utilized computer build-in web camera to capture the input video in real time, and use this input as texture to attach it to transforming surfaces and dimensions.
-you could see yourself being pixelized, transformed,manipulated,digitized.
-it is just revealing the truth that what we saw ourselves on the screen is just all the computer programs, algorithm and pixels that pretended to be us, and we are all really believed what we saw in the screen is real us.
+It utilized computer build-in web camera to capture the input video in real time, and use this input as texture to attach to transforming surfaces and dimensions.
+you could see yourself being pixelated, transformed, manipulated,digitized in this program.
+It is just revealing the truth that what we saw ourselves on the screen is just all the computer programs, algorithm and pixels that pretended to be us, and we are all really believed what we saw in the screen is real us.
 The idea behind it was to alert viewer of the truth of being digitized.we know nowadays people are all going crazy about virtual reality, but imagine a future when your digitized identity start to wipe out your identity in real life.
 the virtual and digitized you are too good and you just want it to be true.
 
