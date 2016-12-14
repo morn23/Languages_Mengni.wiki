@@ -16,7 +16,7 @@ A [link](https://github.com/morn23/Languages_Mengni/tree/master/Final_Project_Me
 
 Image documentation: 
 
-![](https://postimg.org/image/hp6r8g5cf/)
+![](https://s27.postimg.org/6cu5qnwnn/Screen_Shot_2016_12_14_at_8_29_40_AM.png)
 <iframe src="https://player.vimeo.com/video/195588925" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/195588925">digitize</a> from <a href="https://vimeo.com/fengmengni">fengmengni</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
 
