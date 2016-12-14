@@ -12,7 +12,7 @@ How to use it
 just stand or sit in front of the screen, and acting whatever you like.
 
 
-A link to the code.
+A [link](https://github.com/morn23/Languages_Mengni/tree/master/Final_Project_Mengni_Being_Digitized) to the code.
 
 Image documentation: 
 
